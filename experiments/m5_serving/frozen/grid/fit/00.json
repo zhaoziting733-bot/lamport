@@ -1,0 +1,247 @@
+{
+  "schema": "bench-result-v1",
+  "model": "models/qwen3-0.6b-base",
+  "urls": [
+    "http://127.0.0.1:38157"
+  ],
+  "concurrency": 1,
+  "seed": 681400,
+  "warmup": 1,
+  "summary": {
+    "requests": 24,
+    "errors": 0,
+    "ended_short": 0,
+    "duration_s": 6.789210416027345,
+    "output_tok_s": 113.1206654292193,
+    "requests_per_s": 3.535020794663103,
+    "ttft_s": {
+      "p50": 0.02191377102280967,
+      "p90": 0.02359982072375715,
+      "p99": 0.024196639821166172
+    },
+    "tpot_s": {
+      "mean": 0.00840912421363198,
+      "p50": 0.00841431182268406,
+      "p90": 0.008592886699648994,
+      "p99": 0.008654272192694818
+    }
+  },
+  "records": [
+    {
+      "prompt_tokens": 64,
+      "output_tokens": 32,
+      "start_s": 0.6461681670043617,
+      "first_s": 0.6699198750429787,
+      "end_s": 0.9367593330098316,
+      "generated": 32,
+      "error": null
+    },
+    {
+      "prompt_tokens": 64,
+      "output_tokens": 32,
+      "start_s": 0.9367785420035943,
+      "first_s": 0.9582835829933174,
+      "end_s": 1.22169566701632,
+      "generated": 32,
+      "error": null
+    },
+    {
+      "prompt_tokens": 64,
+      "output_tokens": 32,
+      "start_s": 1.2217157499981113,
+      "first_s": 1.2448724579880945,
+      "end_s": 1.5086219580261968,
+      "generated": 32,
+      "error": null
+    },
+    {
+      "prompt_tokens": 64,
+      "output_tokens": 32,
+      "start_s": 1.5086480420432054,
+      "first_s": 1.5295920000062324,
+      "end_s": 1.7962242499925196,
+      "generated": 32,
+      "error": null
+    },
+    {
+      "prompt_tokens": 64,
+      "output_tokens": 32,
+      "start_s": 1.7962781669921242,
+      "first_s": 1.8205923750065267,
+      "end_s": 2.0738864580052905,
+      "generated": 32,
+      "error": null
+    },
+    {
+      "prompt_tokens": 64,
+      "output_tokens": 32,
+      "start_s": 2.0739061670028605,
+      "first_s": 2.0957000420312397,
+      "end_s": 2.3473479580134153,
+      "generated": 32,
+      "error": null
+    },
+    {
+      "prompt_tokens": 64,
+      "output_tokens": 32,
+      "start_s": 2.347370083036367,
+      "first_s": 2.3691092079970986,
+      "end_s": 2.6313937500235625,
+      "generated": 32,
+      "error": null
+    },
+    {
+      "prompt_tokens": 64,
+      "output_tokens": 32,
+      "start_s": 2.631418125005439,
+      "first_s": 2.6527169170440175,
+      "end_s": 2.9076460000360385,
+      "generated": 32,
+      "error": null
+    },
+    {
+      "prompt_tokens": 64,
+      "output_tokens": 32,
+      "start_s": 2.9076669170171954,
+      "first_s": 2.9289680420188233,
+      "end_s": 3.1897020830074325,
+      "generated": 32,
+      "error": null
+    },
+    {
+      "prompt_tokens": 64,
+      "output_tokens": 32,
+      "start_s": 3.189739958033897,
+      "first_s": 3.211615583044477,
+      "end_s": 3.4774052920402028,
+      "generated": 32,
+      "error": null
+    },
+    {
+      "prompt_tokens": 64,
+      "output_tokens": 32,
+      "start_s": 3.4774258750258014,
+      "first_s": 3.5004047920228913,
+      "end_s": 3.769118249998428,
+      "generated": 32,
+      "error": null
+    },
+    {
+      "prompt_tokens": 64,
+      "output_tokens": 32,
+      "start_s": 3.7691372919944115,
+      "first_s": 3.790223167045042,
+      "end_s": 4.049339291988872,
+      "generated": 32,
+      "error": null
+    },
+    {
+      "prompt_tokens": 64,
+      "output_tokens": 32,
+      "start_s": 4.049359249998815,
+      "first_s": 4.071234917035326,
+      "end_s": 4.332023292023223,
+      "generated": 32,
+      "error": null
+    },
+    {
+      "prompt_tokens": 64,
+      "output_tokens": 32,
+      "start_s": 4.332042333029676,
+      "first_s": 4.355287750018761,
+      "end_s": 4.611729542026296,
+      "generated": 32,
+      "error": null
+    },
+    {
+      "prompt_tokens": 64,
+      "output_tokens": 32,
+      "start_s": 4.611749875009991,
+      "first_s": 4.633096583012957,
+      "end_s": 4.8934967500390485,
+      "generated": 32,
+      "error": null
+    },
+    {
+      "prompt_tokens": 64,
+      "output_tokens": 32,
+      "start_s": 4.893516208045185,
+      "first_s": 4.913776333036367,
+      "end_s": 5.178701875032857,
+      "generated": 32,
+      "error": null
+    },
+    {
+      "prompt_tokens": 64,
+      "output_tokens": 32,
+      "start_s": 5.1787218330428,
+      "first_s": 5.2025248749996535,
+      "end_s": 5.465220250014681,
+      "generated": 32,
+      "error": null
+    },
+    {
+      "prompt_tokens": 64,
+      "output_tokens": 32,
+      "start_s": 5.465240708028432,
+      "first_s": 5.488016791990958,
+      "end_s": 5.748915750009473,
+      "generated": 32,
+      "error": null
+    },
+    {
+      "prompt_tokens": 64,
+      "output_tokens": 32,
+      "start_s": 5.748938333010301,
+      "first_s": 5.771953792020213,
+      "end_s": 6.032733708037995,
+      "generated": 32,
+      "error": null
+    },
+    {
+      "prompt_tokens": 64,
+      "output_tokens": 32,
+      "start_s": 6.032753917039372,
+      "first_s": 6.055823792004958,
+      "end_s": 6.307297708000988,
+      "generated": 32,
+      "error": null
+    },
+    {
+      "prompt_tokens": 64,
+      "output_tokens": 32,
+      "start_s": 6.307317750004586,
+      "first_s": 6.329269625013694,
+      "end_s": 6.587228582997341,
+      "generated": 32,
+      "error": null
+    },
+    {
+      "prompt_tokens": 64,
+      "output_tokens": 32,
+      "start_s": 6.587249000032898,
+      "first_s": 6.607921958027873,
+      "end_s": 6.860723624995444,
+      "generated": 32,
+      "error": null
+    },
+    {
+      "prompt_tokens": 64,
+      "output_tokens": 32,
+      "start_s": 6.860742582997773,
+      "first_s": 6.882926958031021,
+      "end_s": 7.148102042032406,
+      "generated": 32,
+      "error": null
+    },
+    {
+      "prompt_tokens": 64,
+      "output_tokens": 32,
+      "start_s": 7.148121417034417,
+      "first_s": 7.170472167024855,
+      "end_s": 7.4353785830317065,
+      "generated": 32,
+      "error": null
+    }
+  ]
+}

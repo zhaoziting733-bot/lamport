@@ -1,0 +1,28 @@
+{
+  "argv": [
+    "vllm",
+    "serve",
+    "models/qwen3-0.6b-base",
+    "--tensor-parallel-size",
+    "1",
+    "--max-model-len",
+    "1024",
+    "--dtype",
+    "float16",
+    "--kv-cache-dtype",
+    "float16",
+    "--port",
+    "38157",
+    "--host",
+    "127.0.0.1",
+    "--kv-cache-memory-bytes",
+    "1073741824"
+  ],
+  "markers": [
+    "MLX device set to: Device(gpu, 0)",
+    "METAL_ATTN",
+    "MLX-LM model loaded",
+    "585 grouped blocks",
+    "1.00 GiB"
+  ]
+}

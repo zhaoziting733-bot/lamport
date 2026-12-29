@@ -1,0 +1,66 @@
+{
+  "machine": "m5-pro-20-fp16",
+  "environment": "macOS 27.3, vLLM Metal 0.35.0 MLX, effective TPOT",
+  "steps": [
+    {
+      "batch": 1,
+      "seconds": 0.00840912421363198,
+      "predicted_device_seconds": 0.005463717458971645
+    },
+    {
+      "batch": 7,
+      "seconds": 0.012987076837719063,
+      "predicted_device_seconds": 0.007073905124596486
+    },
+    {
+      "batch": 3,
+      "seconds": 0.01103148454022894,
+      "predicted_device_seconds": 0.006618498512096533
+    },
+    {
+      "batch": 9,
+      "seconds": 0.01029677901197017,
+      "predicted_device_seconds": 0.005789007896471611
+    },
+    {
+      "batch": 3,
+      "seconds": 0.01056069461159378,
+      "predicted_device_seconds": 0.0061305628558465785
+    },
+    {
+      "batch": 1,
+      "seconds": 0.009318079130182053,
+      "predicted_device_seconds": 0.005821536940221611
+    },
+    {
+      "batch": 9,
+      "seconds": 0.012914679325119999,
+      "predicted_device_seconds": 0.007545576258971436
+    },
+    {
+      "batch": 7,
+      "seconds": 0.009717563229725041,
+      "predicted_device_seconds": 0.005707685287096616
+    },
+    {
+      "batch": 9,
+      "seconds": 0.019115240811633186,
+      "predicted_device_seconds": 0.009009383227721296
+    },
+    {
+      "batch": 3,
+      "seconds": 0.009191293233876638,
+      "predicted_device_seconds": 0.005545040068346634
+    },
+    {
+      "batch": 7,
+      "seconds": 0.016334040879843987,
+      "predicted_device_seconds": 0.008212421655846373
+    },
+    {
+      "batch": 1,
+      "seconds": 0.009039396618293243,
+      "predicted_device_seconds": 0.005658891721471623
+    }
+  ]
+}

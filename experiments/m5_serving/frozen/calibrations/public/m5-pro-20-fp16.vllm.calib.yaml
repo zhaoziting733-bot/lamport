@@ -1,0 +1,19 @@
+schema: calib-v1
+machine: m5-pro-20-fp16
+data_sha256: b519229680de9e56486642499105d501d8608578a680452d4ce11f811688773d
+environment: macOS 27.3, vLLM Metal 0.35.0 MLX, effective TPOT
+tier_read_bytes_per_s: {}
+efficiency: {}
+overhead_layer_s: null
+c0_s:
+  value: 0.0028719476381322833
+  lo: 0.0008843767925217345
+  hi: 0.004859518483742832
+  "n": 12
+c1_s:
+  value: 0.0004312642296428705
+  lo: 0.0000953034382944484
+  hi: 0.0007672250209912926
+  "n": 12
+alpha_s: {}
+beta_bytes_per_s: {}

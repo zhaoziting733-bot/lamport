@@ -1,0 +1,247 @@
+{
+  "schema": "bench-result-v1",
+  "model": "models/qwen3-0.6b-base",
+  "urls": [
+    "http://127.0.0.1:38157"
+  ],
+  "concurrency": 2,
+  "seed": 681412,
+  "warmup": 2,
+  "summary": {
+    "requests": 24,
+    "errors": 0,
+    "ended_short": 0,
+    "duration_s": 3.84813454200048,
+    "output_tok_s": 199.577221538816,
+    "requests_per_s": 6.236788173088,
+    "ttft_s": {
+      "p50": 0.04137154150521383,
+      "p90": 0.04738632050575688,
+      "p99": 0.04939849627320655
+    },
+    "tpot_s": {
+      "mean": 0.009007697973243257,
+      "p50": 0.009020900515268647,
+      "p90": 0.00929202917407477,
+      "p99": 0.009355574224684988
+    }
+  },
+  "records": [
+    {
+      "prompt_tokens": 160,
+      "output_tokens": 32,
+      "start_s": 0.3893013329943642,
+      "first_s": 0.42747587501071393,
+      "end_s": 0.7032569170114584,
+      "generated": 32,
+      "error": null
+    },
+    {
+      "prompt_tokens": 160,
+      "output_tokens": 32,
+      "start_s": 0.3894553749705665,
+      "first_s": 0.43667833297513425,
+      "end_s": 0.7033975420054048,
+      "generated": 32,
+      "error": null
+    },
+    {
+      "prompt_tokens": 160,
+      "output_tokens": 32,
+      "start_s": 0.7032755829859525,
+      "first_s": 0.7532537080114707,
+      "end_s": 1.0244777500047348,
+      "generated": 32,
+      "error": null
+    },
+    {
+      "prompt_tokens": 160,
+      "output_tokens": 32,
+      "start_s": 0.7034103329642676,
+      "first_s": 0.7433368329657242,
+      "end_s": 1.0243477079784498,
+      "generated": 32,
+      "error": null
+    },
+    {
+      "prompt_tokens": 160,
+      "output_tokens": 32,
+      "start_s": 1.0243686669855379,
+      "first_s": 1.0693488329998218,
+      "end_s": 1.3401029169908725,
+      "generated": 32,
+      "error": null
+    },
+    {
+      "prompt_tokens": 160,
+      "output_tokens": 32,
+      "start_s": 1.02448970801197,
+      "first_s": 1.059290167002473,
+      "end_s": 1.3399778750026599,
+      "generated": 32,
+      "error": null
+    },
+    {
+      "prompt_tokens": 160,
+      "output_tokens": 32,
+      "start_s": 1.3399970419704914,
+      "first_s": 1.375131041975692,
+      "end_s": 1.653181916975882,
+      "generated": 32,
+      "error": null
+    },
+    {
+      "prompt_tokens": 160,
+      "output_tokens": 32,
+      "start_s": 1.3401141249923967,
+      "first_s": 1.3863338750088587,
+      "end_s": 1.6533191250055097,
+      "generated": 32,
+      "error": null
+    },
+    {
+      "prompt_tokens": 160,
+      "output_tokens": 32,
+      "start_s": 1.6532026249915361,
+      "first_s": 1.6992302499711514,
+      "end_s": 1.9735554580111057,
+      "generated": 32,
+      "error": null
+    },
+    {
+      "prompt_tokens": 160,
+      "output_tokens": 32,
+      "start_s": 1.6533323329640552,
+      "first_s": 1.6898982499842532,
+      "end_s": 1.9734115419560112,
+      "generated": 32,
+      "error": null
+    },
+    {
+      "prompt_tokens": 160,
+      "output_tokens": 32,
+      "start_s": 1.9734304170124233,
+      "first_s": 2.008292124955915,
+      "end_s": 2.2921091669704765,
+      "generated": 32,
+      "error": null
+    },
+    {
+      "prompt_tokens": 160,
+      "output_tokens": 32,
+      "start_s": 1.973566833010409,
+      "first_s": 2.0174538749852218,
+      "end_s": 2.2922413329943083,
+      "generated": 32,
+      "error": null
+    },
+    {
+      "prompt_tokens": 160,
+      "output_tokens": 32,
+      "start_s": 2.2921289579826407,
+      "first_s": 2.339153916982468,
+      "end_s": 2.61798258300405,
+      "generated": 32,
+      "error": null
+    },
+    {
+      "prompt_tokens": 160,
+      "output_tokens": 32,
+      "start_s": 2.2922535829711705,
+      "first_s": 2.329027124971617,
+      "end_s": 2.617850874958094,
+      "generated": 32,
+      "error": null
+    },
+    {
+      "prompt_tokens": 160,
+      "output_tokens": 32,
+      "start_s": 2.6178694579866715,
+      "first_s": 2.6523886669892818,
+      "end_s": 2.9374931670026854,
+      "generated": 32,
+      "error": null
+    },
+    {
+      "prompt_tokens": 160,
+      "output_tokens": 32,
+      "start_s": 2.6179949999786913,
+      "first_s": 2.6608115829876624,
+      "end_s": 2.9376380830071867,
+      "generated": 32,
+      "error": null
+    },
+    {
+      "prompt_tokens": 160,
+      "output_tokens": 32,
+      "start_s": 2.9375131669803523,
+      "first_s": 2.9849711669958197,
+      "end_s": 3.265005957975518,
+      "generated": 32,
+      "error": null
+    },
+    {
+      "prompt_tokens": 160,
+      "output_tokens": 32,
+      "start_s": 2.937649582978338,
+      "first_s": 2.974493082961999,
+      "end_s": 3.2648740420117974,
+      "generated": 32,
+      "error": null
+    },
+    {
+      "prompt_tokens": 160,
+      "output_tokens": 32,
+      "start_s": 3.2648954169708304,
+      "first_s": 3.312351749977097,
+      "end_s": 3.5924761669593863,
+      "generated": 32,
+      "error": null
+    },
+    {
+      "prompt_tokens": 160,
+      "output_tokens": 32,
+      "start_s": 3.265018499980215,
+      "first_s": 3.3041925829602405,
+      "end_s": 3.5923459999612533,
+      "generated": 32,
+      "error": null
+    },
+    {
+      "prompt_tokens": 160,
+      "output_tokens": 32,
+      "start_s": 3.592365249991417,
+      "first_s": 3.636282666993793,
+      "end_s": 3.915543707960751,
+      "generated": 32,
+      "error": null
+    },
+    {
+      "prompt_tokens": 160,
+      "output_tokens": 32,
+      "start_s": 3.5924897919758223,
+      "first_s": 3.6275968329864554,
+      "end_s": 3.9154152079718187,
+      "generated": 32,
+      "error": null
+    },
+    {
+      "prompt_tokens": 160,
+      "output_tokens": 32,
+      "start_s": 3.9154349169693887,
+      "first_s": 3.9533662920002826,
+      "end_s": 4.237337708007544,
+      "generated": 32,
+      "error": null
+    },
+    {
+      "prompt_tokens": 160,
+      "output_tokens": 32,
+      "start_s": 3.9155645829741843,
+      "first_s": 3.962692499975674,
+      "end_s": 4.237435874994844,
+      "generated": 32,
+      "error": null
+    }
+  ]
+}
