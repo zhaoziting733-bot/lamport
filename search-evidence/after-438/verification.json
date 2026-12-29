@@ -1,0 +1,22 @@
+{
+  "original": {
+    "requests": 11096,
+    "input_sha256": "e98bbc46b5af05d9f51bc33dd379bb2eec9b6d3e9ada6a989748bc95246eee18",
+    "plan": 6744,
+    "with_ties": 2184,
+    "none": 4352,
+    "base_sha256": "cbf06a8ca38df9242bca653b7c0b392484a4cc653848f51aa40f158161b3d5b9",
+    "core_sha256": "cbf06a8ca38df9242bca653b7c0b392484a4cc653848f51aa40f158161b3d5b9"
+  },
+  "expanded": {
+    "requests": 6083,
+    "input_sha256": "2b7d97f42ad0eb1bb96a1a7398e8617f2fa96416a95ecefd219a11f571a173b3",
+    "plan": 3743,
+    "with_ties": 1460,
+    "none": 2340,
+    "base_sha256": "be95a1d3decc9353ca2515c2dd6a5a71208fc494ac00ecf2454496a588641e23",
+    "core_sha256": "be95a1d3decc9353ca2515c2dd6a5a71208fc494ac00ecf2454496a588641e23"
+  },
+  "total": 17179,
+  "distinct": 11516
+}

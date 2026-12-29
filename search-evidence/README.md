@@ -1,5 +1,9 @@
 # Search scheduling on top of #441
 
+## Review update after #438
+
+[Six interleaved pairs and the full 17,179-request comparison](after-438/README.md) address the [maintainer's request](https://github.com/inferphysics/lamport/pull/472#issuecomment-8174480649). All outputs matched. Median total search time on an M5 Pro went from 25.40270 ms to 19.76950 ms across the two revisions. [Reproduction steps](after-438/REPRODUCE.md) include the public input source and exact revisions. The material below uses the earlier baseline.
+
 This directory is only in the submitting fork. The proposed change is confined to
 `crates/lamport-core/src/cost/search.rs`. OpenAI Codex prepared the implementation,
 tests and measurements for the submitting account.

@@ -1,0 +1,26 @@
+Benchmarking search/dense-405b-h100x64
+Benchmarking search/dense-405b-h100x64: Warming up for 3.0000 s
+Benchmarking search/dense-405b-h100x64: Collecting 10 samples in estimated 20.164 s (5555 iterations)
+Benchmarking search/dense-405b-h100x64: Analyzing
+search/dense-405b-h100x64
+                        time:   [3.0816 ms 3.1955 ms 3.3949 ms]
+                        change: [−13.360% −8.8467% −4.4484%] (p = 0.00 < 0.05)
+                        Performance has improved.
+
+Benchmarking search/dense-405b-sn40l-64
+Benchmarking search/dense-405b-sn40l-64: Warming up for 3.0000 s
+Benchmarking search/dense-405b-sn40l-64: Collecting 10 samples in estimated 20.033 s (1320 iterations)
+Benchmarking search/dense-405b-sn40l-64: Analyzing
+search/dense-405b-sn40l-64
+                        time:   [15.028 ms 15.411 ms 15.836 ms]
+                        change: [−21.938% −19.530% −16.818%] (p = 0.00 < 0.05)
+                        Performance has improved.
+
+Benchmarking search/moe-1t-h100x1024
+Benchmarking search/moe-1t-h100x1024: Warming up for 3.0000 s
+Benchmarking search/moe-1t-h100x1024: Collecting 10 samples in estimated 20.030 s (13k iterations)
+Benchmarking search/moe-1t-h100x1024: Analyzing
+search/moe-1t-h100x1024 time:   [1.4824 ms 1.5051 ms 1.5347 ms]
+                        change: [−36.274% −34.604% −32.895%] (p = 0.00 < 0.05)
+                        Performance has improved.
+

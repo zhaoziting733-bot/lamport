@@ -1,5 +1,9 @@
 # Comparing search results across helper budgets
 
+## Review update after #438
+
+[Six interleaved pairs and the full 17,179-request comparison](after-438/README.md) address the [maintainer's request](https://github.com/inferphysics/lamport/pull/472#issuecomment-8174480649). All outputs matched. Median total search time on an M5 Pro went from 25.40270 ms to 19.76950 ms across the two revisions. [Reproduction steps](after-438/REPRODUCE.md) include the public input source and exact revisions. The material below uses the earlier baseline.
+
 Run these commands with the two source trees on the same machine and a populated
 Cargo cache. Keep the Rust version and build settings fixed. The base is
 `332297ae82a11eb10b1499893ad4f6b5b676a628`, including [#441](https://github.com/inferphysics/lamport/pull/441).
