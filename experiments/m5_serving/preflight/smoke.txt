@@ -1,0 +1,2 @@
+['--tensor-parallel-size', '1', '--max-model-len', '1024', '--dtype', 'float16', '--kv-cache-dtype', 'float16']
+{'requests': 4, 'errors': 0, 'ended_short': 0}

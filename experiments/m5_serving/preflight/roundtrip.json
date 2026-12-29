@@ -1,0 +1,7 @@
+{
+  "torch": "2.14.0",
+  "tensors": 310,
+  "elements": 596049920,
+  "all_finite": true,
+  "cpu_cast_bitwise_equal": true
+}

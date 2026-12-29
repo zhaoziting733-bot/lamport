@@ -1,0 +1,1 @@
+lamport detect: nvidia-smi not found: no NVIDIA driver on this host (use --from)
