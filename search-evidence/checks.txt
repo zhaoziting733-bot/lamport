@@ -1,0 +1,21 @@
+cargo fmt --all --check                                          passed
+cargo clippy --workspace --all-targets --locked -- -D warnings     passed
+cargo test --workspace --locked                                   153 passed, 4 ignored
+ruff check python tests experiments                               passed
+ruff format --check python tests experiments                      421 files already formatted
+mypy                                                             180 source files, no issues
+lamport check machines/*.yaml                                     44 OK
+Additional reference diagnostic (outside the PR test gates)
+python experiments/headroom/checks.py
+  Completed. Machine validation passed. As in earlier runs, all three
+  SN40L-16 Check A values (884, 1597, 1597 tok/s) miss the 1,100 ±15%
+  reference. This diagnostic runs the unchanged NumPy model.
+
+Python 3.13.18 with the local release extension
+python -m pytest -q -n 6 --tb=short
+  2,359 collected. The sandbox prevented binding local sockets.
+  2,318 passed, 24 skipped, 14 failures and 3 setup errors.
+  All 17 affected cases were in test_bench.py (5) and test_hal.py (12).
+python -m pytest -q -n 2 --tb=short tests/python/test_bench.py tests/python/test_hal.py
+  With local socket binding allowed, all 32 cases passed.
+  Across both runs, 2,335 distinct cases passed and 24 were skipped.
