@@ -1,0 +1,7 @@
+output tokens/s, plan / default: 1.092 (95% CI 1.048-1.132), better
+tpot_mean_s, plan / default: 0.916 (better)
+ttft_p50_s, plan / default: 0.948 (better)
+Every honest result counts, including no difference or a loss.
+
+leaderboard row (paste into your PR):
+| 1 measured A/B | @<you> | 1.092x [1.05, 1.13] | models/qwen3-0.6b-base, concurrency 5, <GPU> | <PR link> |

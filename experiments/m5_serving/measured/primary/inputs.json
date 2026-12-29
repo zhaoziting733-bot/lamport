@@ -1,0 +1,18 @@
+{
+  "started": "2026-12-29T06:58:30.726045+00:00",
+  "sha256": {
+    "calibrations/public/m5-pro-20-fp16.vllm.calib.yaml": "f581c9af0f1aaa0e9b733efd9e1b89b5b088bcf0363300eef27e325ccdcf51e3",
+    "plan.json": "a376cc096dddbc89a16c52fd3923cc02b5b8805d8b885090ea2325052c6b3b3a",
+    "plan.vllm.json": "e29db97587fb5e43e965497225e9e57bfc0a8159d31ad90a9ecf0ee4a50b2b19",
+    "default.vllm.json": "2cb9052dc3d862be0cefc34469631af3e9cd3a71ed47037912f48b111a0564e0"
+  },
+  "env": {
+    "VLLM_METAL_BACKEND": "mlx",
+    "VLLM_MLX_DEVICE": "gpu",
+    "PYTORCH_ENABLE_MPS_FALLBACK": "0",
+    "HF_HUB_OFFLINE": "1",
+    "VLLM_NO_USAGE_STATS": "1"
+  },
+  "controller": "3.13.18",
+  "engine": "vllm"
+}

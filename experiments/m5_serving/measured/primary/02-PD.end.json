@@ -1,0 +1,65 @@
+{
+  "at": "2026-12-29T06:59:47.335352+00:00",
+  "raw_sha256": "9e4640b549f5c854f607981386a9ba1f684b8a03ddc89fdbb3a00830c3d9ca6d",
+  "arms": [
+    {
+      "role": "P",
+      "log_sha256": "309f7fcf6157975a6b0ac9f4b261ce161050ccdf0d55a5993085ccdd72c45856",
+      "startup": {
+        "model_tag": "models/qwen3-0.6b-base",
+        "model": "models/qwen3-0.6b-base",
+        "host": "127.0.0.1",
+        "port": 38157,
+        "dtype": "float16",
+        "kv_cache_dtype": "float16",
+        "max_model_len": 1024,
+        "kv_cache_memory_bytes": 1073741824,
+        "max_num_seqs": 5
+      },
+      "markers": [
+        "Initializing a V1 LLM engine (v0.35.0)",
+        "dtype=torch.float16, max_seq_len=1024",
+        "tensor_parallel_size=1,",
+        "MLX device set to: Device(gpu, 0)",
+        "MLX-LM model loaded",
+        "Setting kv cache block size to 16 for METAL_ATTN",
+        "Keeping 28 KV cache regions (1.00 GiB) resident",
+        "585 grouped blocks",
+        "kv_cache_dtype=float16",
+        "enable_prefix_caching=True",
+        "enforce_eager=False",
+        "Metal: chunked prefill enabled (paged attention), max_num_batched_tokens=2048"
+      ],
+      "http_200": 65
+    },
+    {
+      "role": "D",
+      "log_sha256": "eb97d9ec147df09b29012dcc0879b5011ad89eb6b1d7faefa99b6f1f50c874e3",
+      "startup": {
+        "model_tag": "models/qwen3-0.6b-base",
+        "model": "models/qwen3-0.6b-base",
+        "host": "127.0.0.1",
+        "port": 38157,
+        "dtype": "float16",
+        "kv_cache_dtype": "float16",
+        "max_model_len": 1024,
+        "kv_cache_memory_bytes": 1073741824
+      },
+      "markers": [
+        "Initializing a V1 LLM engine (v0.35.0)",
+        "dtype=torch.float16, max_seq_len=1024",
+        "tensor_parallel_size=1,",
+        "MLX device set to: Device(gpu, 0)",
+        "MLX-LM model loaded",
+        "Setting kv cache block size to 16 for METAL_ATTN",
+        "Keeping 28 KV cache regions (1.00 GiB) resident",
+        "585 grouped blocks",
+        "kv_cache_dtype=float16",
+        "enable_prefix_caching=True",
+        "enforce_eager=False",
+        "Metal: chunked prefill enabled (paged attention), max_num_batched_tokens=2048"
+      ],
+      "http_200": 65
+    }
+  ]
+}
